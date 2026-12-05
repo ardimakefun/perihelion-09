@@ -1,0 +1,6 @@
+[
+  { "name": "01-space-flight.jpg", "query": "?shot=space&seed=9" },
+  { "name": "02-surface-rover.jpg", "query": "?shot=surface&seed=9" },
+  { "name": "03-chart-refit.jpg", "query": "?shot=chart&seed=9" },
+  { "name": "04-expedition-codex.jpg", "query": "?shot=codex&seed=9" }
+]
